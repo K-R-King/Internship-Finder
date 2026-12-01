@@ -13,20 +13,20 @@
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
-    "next": "16.4.5",
-    "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.64.1",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.5",
-    "playwright-core": "1.64.1",
+    "eslint-config-next": "16.4.6",
+    "playwright-core": "1.65.1",
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "3.2.7"
